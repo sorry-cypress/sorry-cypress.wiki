@@ -42,6 +42,7 @@ Now set the environment variables (for local demo in `docker-compose.full.yml`:
 AWS_ACCESS_KEY_ID:  <access key from step 4>
 AWS_SECRET_ACCESS_KEY: <secret from step 4>
 S3_BUCKET: <bucketname>
+S3_REGION: <region_name>
 ```
 
 Now sorry-cypress will start uploading the screenshots to the bucket you've just created using [https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/S3.html](s3.getSignedUrl).
