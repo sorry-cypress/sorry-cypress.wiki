@@ -1,7 +1,5 @@
 This is a tutorial for deploying self-hosted, on-premise alternative to Cypress dashboard on your own AWS infrastructure.
 
-**⭐️ Alternative configurations / contributions are welcome! ⭐️**
-
 ## TL;DR (5 minutes)
 
 It takes just 5 minutes to deploy `sorry-cypress` on AWS using AWS CloudFormation template, you're getting a "full" version of the service with:
@@ -29,9 +27,7 @@ It takes just 5 minutes to deploy `sorry-cypress` on AWS using AWS CloudFormatio
 aws cloudformation create-stack --template-url https://s3.amazonaws.com/agoldis.dev/sorry-cypress/sorry-cypress-stack.yml --capabilities CAPABILITY_IAM --stack-name sorry-cypress-2
 ```
 
-## Tutorial
-
-### Pre-requesties
+## Details
 
 Make sure you have access to your AWS account and `aws-cli` installed.
 
@@ -90,4 +86,6 @@ The stack created [AWS Application Load Balancer](https://docs.aws.amazon.com/el
 
 ## Questions, Suggestions
 
-Please open an issue, I will be happy to assist!
+**⭐️ Alternative configurations / contributions are welcome! ⭐️**
+
+The template is available at https://github.com/agoldis/sorry-cypress/blob/master/cloudfront/sorry-cypress.yml.
