@@ -33,6 +33,16 @@ aws cloudformation create-stack --template-url https://s3.amazonaws.com/agoldis.
 
 Make sure you have access to your AWS account and `aws-cli` installed.
 
+### AWS resources pricing per month
+
+You're only paying for AWS resources. Here's a rough estimator of price / month for using the resources used within the stack. The actual usage might be higher (or lower) based on actual usage
+
+- Fargate pricing based on [calculator](http://fargate-pricing-calculator.site.s3-website-us-east-1.amazonaws.com/) **\$35.546 USD** (1 vCPU, 2GB RAM) or **\$17.773 USD** (0.5 vCPU, 1GB RAM)
+- EC2 Application Load Balancer based on [calculator](https://aws.amazon.com/elasticloadbalancing/pricing/) **\$19.35 USD** (0.5 GB / hour, 0.5 connections / second)
+- S3 + Cloudwatch = varies based on usage
+
+Too expensive? Try [free Heroku setup](https://github.com/agoldis/sorry-cypress/wiki/Heroku-Tutorial).
+
 ### Overview
 
 The CloudFormation stack uses AWS Elastic Container Service (ECS) to run the services above. The configurarion includes networks and Load Balancer for secure and convinient access to the service.
