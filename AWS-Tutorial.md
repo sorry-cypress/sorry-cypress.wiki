@@ -21,6 +21,8 @@ It takes just 5 minutes to deploy `sorry-cypress` on AWS using AWS CloudFormatio
 4. [Reconfigure cypress](https://github.com/agoldis/sorry-cypress#Reconfiguring-Cypress) to use DirectorURL from the previous step.
 5. That's it! 🎉 Don't forget to star this repo.
 
+![AWS Amazon sorry-cypress](https://s3.amazonaws.com/agoldis.dev/sorry-cypress/aws-sorry-cypress.gif)
+
 ### Love CLI?
 
 ```bash
