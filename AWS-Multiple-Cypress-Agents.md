@@ -1,4 +1,4 @@
-This tutorial is contributed by @mlsad3. The original text is available at https://github.com/agoldis/sorry-cypress/issues/6.
+This tutorial is contributed by [@mlsad3](https://github.com/mlsad3). The original text is available at https://github.com/agoldis/sorry-cypress/issues/6.
 
 ## Running miltiple Cypress agents on AWS
 
