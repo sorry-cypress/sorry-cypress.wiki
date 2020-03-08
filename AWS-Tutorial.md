@@ -101,3 +101,7 @@ The stack created [AWS Application Load Balancer](https://docs.aws.amazon.com/el
 **⭐️ Alternative configurations / contributions are welcome! ⭐️**
 
 The template is available at https://github.com/agoldis/sorry-cypress/blob/master/cloudfront/sorry-cypress.yml.
+
+## Additional resources
+
+[Running Multiple Cypress Agents on AWS](https://github.com/agoldis/sorry-cypress/wiki/AWS-Multiple-Cypress-Agents) by [mlsad3](https://github.com/mlsad3)
