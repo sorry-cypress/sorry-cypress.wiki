@@ -104,4 +104,4 @@ The template is available at https://github.com/agoldis/sorry-cypress/blob/maste
 
 ## Additional resources
 
-[Running Multiple Cypress Agents on AWS](https://github.com/agoldis/sorry-cypress/wiki/AWS-Multiple-Cypress-Agents) by [mlsad3](https://github.com/mlsad3)
+[CodeBuild configuration for running multiple Cypress Agents on AWS](https://github.com/agoldis/sorry-cypress/wiki/AWS-Multiple-Cypress-Agents)
