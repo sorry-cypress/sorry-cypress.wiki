@@ -43,7 +43,7 @@ S3_REGION="us-east-1"
 
 ### `S3_ACL`
 
-The default ACL settings that for S3 items. The default value is `"public-read"`. Read more about [S3 ACL](https://docs.aws.amazon.com/AmazonS3/latest/dev/acl-overview.html)
+ACL settings that for new S3 items. The default value is `"public-read"`. Read more about [S3 ACL](https://docs.aws.amazon.com/AmazonS3/latest/dev/acl-overview.html).
 
 ```sh
 S3_ACL="public-read"
