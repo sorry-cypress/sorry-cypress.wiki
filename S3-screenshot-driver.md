@@ -58,3 +58,23 @@ Setting `S3_READ_URL_PREFIX` to `http://example.com` will change the generated U
 ```sh
 S3_READ_URL_PREFIX=<null>
 ```
+
+###  `S3_IMAGE_KEY_PREFIX`
+
+The prefix to use when uploading the screenshots.
+Setting `S3_IMAGE_KEY_PREFIX` to `images` will change the generated S3 object key for screenshots `images/${key}`.
+
+```sh
+S3_IMAGE_KEY_PREFIX=<null>
+```
+
+### `S3_VIDEO_KEY_PREFIX`
+
+The prefix to use when uploading the videos.
+Setting S3_VIDEO_KEY_PREFIX to `videos` will change the generated S3 object key for videos `videos/${key}`.
+
+```sh
+S3_VIDEO_KEY_PREFIX=<null>
+```
+
+
